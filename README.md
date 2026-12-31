@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @JY9150
-- 🌱 I recently graduated from college with a degree in the Interdisciplinary Program of Electrical Engineering and Computer Science.
-- 👀 I’m interested in Artificial Intelligence, NLP, Blockchain, and Philosophy.
+- 🌱 I'm a CS master student at UC San Diego.
+- 👀 I’m interested in Artificial Intelligence, Natural Language Processing (NLP), Art, and Philosophy.
 - 💞️ I’m looking to collaborate on [MIME](https://github.com/Zen-Transform/Multilingual-IME), a multilingual input method.
 - 📫 How to reach me : [Personal Website](https://jasonyeh.tw), [Linktree](https://linktr.ee/jasonyeh)
 
